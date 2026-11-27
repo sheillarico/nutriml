@@ -1,0 +1,14 @@
+# IMPORTANT: pin these to the versions you trained with in Colab, e.g. run there:
+#   !pip freeze | grep -iE "tensorflow|keras|xgboost|mord|scikit-learn|imbalanced|pandas|numpy|joblib"
+# Saved .keras / .joblib files are version-sensitive.
+fastapi
+uvicorn[standard]
+pydantic>=2
+pandas
+numpy
+scikit-learn
+xgboost
+mord
+imbalanced-learn
+joblib
+tensorflow-cpu
